@@ -1,0 +1,23 @@
+{
+  "name": "mahafpc-procurement-wms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MAHAFPC End-to-End Procurement, Quality Assaying, Warehouse Inventory & Finance Management System",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
